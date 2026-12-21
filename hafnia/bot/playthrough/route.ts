@@ -559,7 +559,7 @@ export function sideSmall(p: P) {
     p.queue.push('Read', 'Tariq', 'Kasper', 'Ørsted', 'Maja', 'Lukas', 'Lene', 'Freja', 'Knud');
     p.talkTo(7, 11);
   });
-  goal(p, 'the bath swimmers', () => !!p.flag('tr.ibswim1') && !!p.flag('tr.ibswim2'), () => { goto(p, 'islandsbrygge'); p.talkTo(5, 3); p.talkTo(10, 7); });
+  goal(p, 'the bath swimmers', () => !!p.flag('tr.ibswim1') && !!p.flag('tr.ibswim2'), () => { goto(p, 'islandsbrygge'); p.talkTo(2, 3); p.talkTo(2, 7); });
   goal(p, 'the Winter Bathers\' Relay', () => !!p.flag('relayDone'), () => { heal(p); goto(p, 'islandsbrygge'); p.talkTo(11, 4); });
   p.notes.push(`Gækkebrev ${p.flag('gaekDone') ? 'done' : 'not done'} (egg ${[...p.s.party, ...p.s.box].some(m => m.egg && m.species === 'togepi') ? 'yes' : 'no'}), relay ${p.flag('relayDone') ? 'won' : 'not won'}, TM Scald ${p.s.bag.tmscald ? 'yes' : 'no'}`);
 }
